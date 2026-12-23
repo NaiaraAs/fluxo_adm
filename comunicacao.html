@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comunicação · FluxoAdmin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topo" class="topo"></header>
+  <main>
+    <h1>Comunicação entre setores</h1>
+    <p class="sub">Mensagens diretas e avisos automáticos gerados pelo fluxo.</p>
+    <div class="lateral">
+      <section class="cartao">
+        <h2>Nova mensagem</h2>
+        <form id="formulario">
+          <label>Para<select name="para"></select></label>
+          <label>Assunto<input name="assunto" required></label>
+          <label>Solicitação relacionada (opcional)
+            <select name="solicitacaoId"><option value="">Nenhuma</option></select>
+          </label>
+          <label>Mensagem<textarea name="texto" rows="4" required></textarea></label>
+          <button>Enviar</button>
+        </form>
+      </section>
+      <section>
+        <div class="abas">
+          <button data-aba="recebidas">Recebidas</button>
+          <button data-aba="enviadas" class="sec">Enviadas</button>
+        </div>
+        <div id="mensagens"></div>
+      </section>
+    </div>
+    <section class="cartao">
+      <h2>Comunicação assertiva e bem-estar</h2>
+      <ul>
+        <li>Seja claro e objetivo: diga o que precisa, quem é o responsável e até quando.</li>
+        <li>Descreva fatos e pedidos, não culpados. Prefira "o pedido #12 venceu o prazo; podemos priorizá-lo?" a cobranças genéricas.</li>
+        <li>Sob pressão, respire e releia antes de enviar. Regular a emoção evita conflitos entre equipes.</li>
+        <li>Sentiu sobrecarga? Avise a gestão com antecedência e proponha redistribuir tarefas.</li>
+      </ul>
+    </section>
+  </main>
+  <script src="js/servico.js"></script>
+  <script src="js/interface.js"></script>
+  <script src="js/comunicacao.js"></script>
+</body>
+</html>

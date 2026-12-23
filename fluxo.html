@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Processo · FluxoAdmin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topo" class="topo"></header>
+  <main>
+    <h1>Processo de solicitação de compra</h1>
+    <p class="sub">Fluxograma, procedimento operacional padrão (POP) e checklist que orientam o sistema.</p>
+    <div class="grade duas">
+      <section class="cartao">
+        <h2>Fluxograma</h2>
+        <div class="fluxo">
+          <div class="no ponta">Início</div><div class="seta"></div>
+          <div class="no">Solicitar a compra<small>Solicitante</small></div><div class="seta"></div>
+          <div class="no">Analisar a solicitação<small>Administrativo</small></div><div class="seta"></div>
+          <div class="no decisao">Solicitação aprovada?<small>Gestão</small></div>
+          <div class="seta"></div>
+          <div class="no volta">Não: devolver ao solicitante com ajustes e voltar à análise</div>
+          <div class="seta"></div>
+          <div class="no">Sim: realizar a compra<small>Compras</small></div><div class="seta"></div>
+          <div class="no">Receber e conferir o material<small>Almoxarifado</small></div><div class="seta"></div>
+          <div class="no">Registrar e finalizar a demanda<small>Administrativo</small></div><div class="seta"></div>
+          <div class="no ponta">Fim</div>
+        </div>
+      </section>
+      <section class="cartao">
+        <h2>POP: passo a passo</h2>
+        <table>
+          <tr><th>Etapa</th><th>Responsável</th><th>Ação</th></tr>
+          <tr><td>1. Solicitação</td><td>Solicitante</td><td>Preenche o formulário com informações e justificativas.</td></tr>
+          <tr><td>2. Análise</td><td>Administrativo</td><td>Confere dados, necessidade e disponibilidade orçamentária.</td></tr>
+          <tr><td>3. Aprovação</td><td>Gestão</td><td>Aprova a solicitação ou a devolve com o motivo.</td></tr>
+          <tr><td>4. Compra</td><td>Compras</td><td>Realiza a aquisição conforme as condições definidas.</td></tr>
+          <tr><td>5. Recebimento</td><td>Almoxarifado</td><td>Recebe o material e confere quantidade e qualidade.</td></tr>
+          <tr><td>6. Finalização</td><td>Administrativo</td><td>Registra a conclusão e comunica o solicitante.</td></tr>
+        </table>
+      </section>
+    </div>
+    <section class="grade duas">
+      <article class="cartao">
+        <h2>Checklist da solicitação</h2>
+        <ul class="checklist">
+          <li>Formulário preenchido corretamente</li>
+          <li>Descrição completa (quantidade, especificação e justificativa)</li>
+          <li>Centro de custo informado</li>
+          <li>Orçamento ou cotação anexado (quando necessário)</li>
+          <li>Aprovação da gestão registrada</li>
+          <li>Pedido de compra realizado</li>
+          <li>Recebimento conferido (quantidade e qualidade)</li>
+          <li>Conclusão da demanda registrada</li>
+        </ul>
+      </article>
+      <article class="cartao">
+        <h2>SLA e melhoria contínua</h2>
+        <p>Cada etapa tem prazo de <strong>48 horas</strong>. Etapas fora do prazo ficam marcadas como atrasadas no painel e reduzem a taxa de cumprimento.</p>
+        <p>Ciclo PDCA: <strong>Plan</strong> planejar melhorias, <strong>Do</strong> executar, <strong>Check</strong> verificar resultados nos indicadores, <strong>Act</strong> corrigir e padronizar.</p>
+      </article>
+    </section>
+  </main>
+  <script src="js/servico.js"></script>
+  <script src="js/interface.js"></script>
+  <script src="js/fluxo.js"></script>
+</body>
+</html>

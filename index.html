@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel · FluxoAdmin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topo" class="topo"></header>
+  <main>
+    <h1>Painel de gestão</h1>
+    <p class="sub">Indicadores, prazos (SLA) e carga de trabalho por setor.</p>
+    <section id="kpis" class="grade"></section>
+    <section class="grade duas">
+      <article class="cartao"><h2>Carga por setor</h2><div id="carga"></div></article>
+      <article class="cartao"><h2 id="tituloMinhas">Pendências</h2><div id="minhas"></div></article>
+    </section>
+    <p><button id="zerar" class="sec">Zerar dados</button></p>
+  </main>
+  <script src="js/servico.js"></script>
+  <script src="js/interface.js"></script>
+  <script src="js/painel.js"></script>
+</body>
+</html>

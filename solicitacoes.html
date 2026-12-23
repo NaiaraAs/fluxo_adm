@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Solicitações · FluxoAdmin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="topo" class="topo"></header>
+  <main>
+    <h1>Solicitações de compra</h1>
+    <p class="sub">Registre pedidos e acompanhe cada etapa do fluxo até a conclusão.</p>
+    <div class="lateral">
+      <section class="cartao">
+        <h2>Nova solicitação</h2>
+        <form id="formulario">
+          <label>Produto ou serviço<input name="produto" required></label>
+          <label>Quantidade<input name="quantidade" type="number" min="1" required></label>
+          <label>Setor de origem<input name="origem" placeholder="Ex.: Financeiro" required></label>
+          <label>Especificação<textarea name="especificacao" rows="2" required></textarea></label>
+          <label>Justificativa<textarea name="justificativa" rows="2" required></textarea></label>
+          <label>Centro de custo<input name="centroCusto" required></label>
+          <label class="check"><input type="checkbox" name="orcamento"> Orçamento ou cotação anexado</label>
+          <ul id="checklist" class="checklist"></ul>
+          <button>Registrar solicitação</button>
+        </form>
+      </section>
+      <section>
+        <label>Mostrar
+          <select id="filtro">
+            <option value="todas">Todas</option>
+            <option value="meu">Pendentes no meu setor</option>
+            <option value="atrasadas">Atrasadas</option>
+            <option value="concluidas">Concluídas</option>
+          </select>
+        </label>
+        <div id="lista"></div>
+      </section>
+    </div>
+  </main>
+  <script src="js/servico.js"></script>
+  <script src="js/interface.js"></script>
+  <script src="js/solicitacoes.js"></script>
+</body>
+</html>
